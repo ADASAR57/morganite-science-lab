@@ -5,4 +5,4 @@
 
 **الموقع:** https://adasar57.github.io/morganite-science-lab/
 
-يعمل كل درس أيضًا دون إنترنت: حمّل الملفات كلها في مجلد واحد وافتح `index.html`.
+تعمل الدروس أيضًا دون إنترنت: [حمّل الملف المضغوط](grade4-term2-offline.zip)، وفكّ الضغط، وافتح `index.html`.
